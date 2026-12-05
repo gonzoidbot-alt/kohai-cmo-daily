@@ -2483,5 +2483,35 @@
   "file": "drafts/2026-12-04-x-linkedin.md",
   "date": "2026-12-04",
   "channel": "x-linkedin"
+ },
+ {
+  "file": "drafts/2026-12-05-geo.md",
+  "date": "2026-12-05",
+  "channel": "geo"
+ },
+ {
+  "file": "drafts/2026-12-05-reddit-hn.md",
+  "date": "2026-12-05",
+  "channel": "reddit-hn"
+ },
+ {
+  "file": "drafts/2026-12-05-seo.md",
+  "date": "2026-12-05",
+  "channel": "seo"
+ },
+ {
+  "file": "drafts/2026-12-05-signals.md",
+  "date": "2026-12-05",
+  "channel": "signals"
+ },
+ {
+  "file": "drafts/2026-12-05-writer.md",
+  "date": "2026-12-05",
+  "channel": "writer"
+ },
+ {
+  "file": "drafts/2026-12-05-x-linkedin.md",
+  "date": "2026-12-05",
+  "channel": "x-linkedin"
  }
 ]
