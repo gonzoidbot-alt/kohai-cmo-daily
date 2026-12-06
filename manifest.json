@@ -2513,5 +2513,35 @@
   "file": "drafts/2026-12-05-x-linkedin.md",
   "date": "2026-12-05",
   "channel": "x-linkedin"
+ },
+ {
+  "file": "drafts/2026-12-06-geo.md",
+  "date": "2026-12-06",
+  "channel": "geo"
+ },
+ {
+  "file": "drafts/2026-12-06-reddit-hn.md",
+  "date": "2026-12-06",
+  "channel": "reddit-hn"
+ },
+ {
+  "file": "drafts/2026-12-06-seo.md",
+  "date": "2026-12-06",
+  "channel": "seo"
+ },
+ {
+  "file": "drafts/2026-12-06-signals.md",
+  "date": "2026-12-06",
+  "channel": "signals"
+ },
+ {
+  "file": "drafts/2026-12-06-writer.md",
+  "date": "2026-12-06",
+  "channel": "writer"
+ },
+ {
+  "file": "drafts/2026-12-06-x-linkedin.md",
+  "date": "2026-12-06",
+  "channel": "x-linkedin"
  }
 ]
